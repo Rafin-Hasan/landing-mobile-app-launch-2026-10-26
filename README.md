@@ -8,3 +8,12 @@ A single-page landing site (React + Vite + Tailwind CSS) for **Mobile App Launch
 npm install
 npm run dev
 ```
+
+## Features
+
+- **Smart Reminders** — Nudges timed to when you’re actually free.
+- **Flexible Streaks** — Miss a day without losing your progress.
+- **Private by Default** — Your data stays on your device.
+- Fully responsive layout from mobile to desktop
+- Keyboard-accessible navigation, visible focus states and reduced-motion support
+- Email signup with inline confirmation
