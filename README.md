@@ -1,5 +1,7 @@
 # Nudge
 
+**Live demo:** https://rafin-hasan.github.io/landing-mobile-app-launch-2026-10-26/
+
 A single-page landing site (React + Vite + Tailwind CSS) for **Mobile App Launch**.
 
 ## Run locally
